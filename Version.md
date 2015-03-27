@@ -2,8 +2,8 @@
 
 - Mejoras actualmente añadidas:
   - Menu de Traducción, esto es posible con la librería [C10N](https://github.com/rodionmoiseev/c10n) hecha por [@rodionmoiseev](https://github.com/rodionmoiseev). El usuario puede seleccionar el idioma en el que quiere ver la aplicación. Actualmente sólo tenemos Inglés y Español.
-  - Añadida traducción al alemán, hecho por ([@Getshi](https://github.com/Getshi)) #48
-  - Añadida traducción al ruso, hecho por ([@rodionmoiseev](https://github.com/rodionmoiseev)) #49
+  - Añadida traducción al alemán, hecho por ([@Getshi](https://github.com/Getshi)) [#48](https://github.com/MazeSolver/MazeSolver/pull/48)
+  - Añadida traducción al ruso, hecho por ([@rodionmoiseev](https://github.com/rodionmoiseev)) [#49](https://github.com/MazeSolver/MazeSolver/pull/49)
 
 ****
 
