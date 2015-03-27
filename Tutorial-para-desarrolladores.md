@@ -1,4 +1,3 @@
-# Tutorial de creación de agentes #
 Para crear agentes MazeSolver dispone de una clase base que indica la estructura que uno de estos debe poseer para ser utilizable por la aplicación. Aunque se trata de un proceso muy sencillo, vamos a realizarlo paso a paso para ahorrar tiempo a todos los interesados en desarrollar nuevos algoritmos de búsqueda para MazeSolver.
 
 Utilizaremos como ejemplo el agente de [escalada](https://en.wikibooks.org/wiki/Artificial_Intelligence/Search/Iterative_Improvement/Hill_Climbing). Se trata de un agente muy simple, pero al mismo tiempo utiliza la mayor parte de las características que suelen definir a los agentes: Decisión basada en el estado actual, memoria sobre estados anteriores y medida heurística del coste de celdas adyacentes.
