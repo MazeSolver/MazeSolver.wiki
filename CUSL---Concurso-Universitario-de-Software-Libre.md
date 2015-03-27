@@ -1,5 +1,3 @@
-##Concurso Universitario de Software Libre ([CUSL](https://www.concursosoftwarelibre.org/1415/))
-
 Este proyecto se esta presentando actualmente al CUSL en la categoría de sistemas.
 
 #¿Qué es el CUSL?
