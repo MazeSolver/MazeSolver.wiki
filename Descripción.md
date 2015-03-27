@@ -1,4 +1,3 @@
-##Descripción
 Mazesolver es una interfaz gráfica para la creación y visualización de laberintos, la configuración y creación de agentes y la ejecución de simulaciones. Permitiendo así que el usuario tenga un control total. Las funcionalidades que proporcionará este programa son:
 
 * Creación de laberintos con distintos algoritmos y parámetros.
