@@ -1,4 +1,4 @@
-**V1.1** [Descargar](http://banot.etsii.ull.es/alu4453/MazeSolver-v1.1.jar)
+**V1.1** [Descargar](http://banot.etsii.ull.es/alu4453/MazeSolver/MazeSolver-v1.1.jar)
 
 - Mejoras actualmente añadidas:
   - Menu de Traducción, esto es posible con la librería [C10N](https://github.com/rodionmoiseev/c10n) hecha por [@rodionmoiseev](https://github.com/rodionmoiseev). El usuario puede seleccionar el idioma en el que quiere ver la aplicación. Actualmente sólo tenemos Inglés y Español.
@@ -7,7 +7,7 @@
 
 ****
 
-**V1.0** [Descargar](http://banot.etsii.ull.es/alu4453/MazeSolver-v1.1.jar)
+**V1.0** [Descargar](http://banot.etsii.ull.es/alu4453/MazeSolver/MazeSolver-v1.1.jar)
 
 Esta versión completamente funcional contiene las siguientes funcionalidades:
 
