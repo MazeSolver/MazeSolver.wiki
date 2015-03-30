@@ -1,4 +1,4 @@
-Este proyecto se esta presentando actualmente al CUSL en la categoría de sistemas.
+Este proyecto se ha presentando al CUSL IX (2014/2015) en la categoría de sistemas.
 
 #¿Qué es el CUSL?
 
@@ -9,4 +9,4 @@ Es un concurso de desarrollo de software, hardware y documentación técnica lib
 El objetivo principal del Concurso Universitario de Software Libre es fomentar la creación y contribuir a la consolidación de la comunidad del Software Libre en la Universidad.
 
 #Otros proyectos
-Quieres ver los otros proyectos que se presentan al concurso accede al enlace siguiente [aqui](https://www.concursosoftwarelibre.org/1415/proyectos) y echa un ojo a todos ellos :)
+Si quieres ver los otros proyectos que se presentan al concurso accede a la [página de proyectos](https://www.concursosoftwarelibre.org/1415/proyectos) y echa un ojo a todos ellos, hay muy buenas ideas y desarrolladores participando :smile:.
