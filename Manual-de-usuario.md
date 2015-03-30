@@ -1,4 +1,4 @@
-# Manual de usuario
+## Manual de usuario
 La interfaz gráfica (GUI) de MazeSolver te permite crear laberintos, agentes, manipular simulaciones, cargar y guardar datos en ficheros y muchas cosas más.  
 
 ![Principal](http://banot.etsii.ull.es/alu4453/MazeSolver/ima/GUI-Principal.png)
