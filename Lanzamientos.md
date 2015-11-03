@@ -1,3 +1,40 @@
+**V1.2.1** [Descargar](http://banot.etsii.ull.es/alu4364/MazeSolver/MazeSolver-v1.2.1.jar)
+
+- Simulaciones:
+  * Mejora de la consistencia en el comportamiento de todos los agentes
+    (todos los agentes deciden el siguiente movimiento antes de que ninguno
+    se mueva en cada iteración)
+
+- General:
+  * Traducción de la aplicación al griego
+  * Copia de agentes utilizando Ctrl+C y Ctrl+V, y borrado de los mismos
+    utilizando Del
+
+******** 
+
+**V1.2** [Descargar](http://banot.etsii.ull.es/alu4364/MazeSolver/MazeSolver-v1.2.jar)
+
+- Agentes:
+  * El color de los agentes se puede personalizar, y se almacena al guardarlos en ficheros
+  * El nombre de los agentes se puede cambiar
+  * Se ha reestructurado el código asociado a los paneles de configuración de los agentes para hacer la reutilización de componentes más sencilla
+
+- Simulaciones:
+  * Añadida la opción de "Ejecución rápida"
+
+- Entornos:
+  * Reestructuración completa de las distintas opciones de creación de entornos para facilitar la comprensión de la diferencia entre "Entorno" y "Laberinto"
+  * El nombre de los entornos puede ser modificado
+  * Implementación de un modo de edición manual de laberintos
+
+- General:
+  * Reorganización de los menús de la aplicación
+  * Adición de enlaces a las páginas web del proyecto
+  * Traducción de la aplicación a italiano, esloveno y rumano
+  * Mejora general del diseño de clases de la aplicación para hacerla más fácilmente extensible y modificable
+
+******** 
+
 **V1.1** [Descargar](http://banot.etsii.ull.es/alu4453/MazeSolver/MazeSolver-v1.1.jar)
 
 - Menu de Traducción, esto es posible con la librería [C10N](https://github.com/rodionmoiseev/c10n) hecha por [@rodionmoiseev](https://github.com/rodionmoiseev). El usuario puede seleccionar el idioma en el que quiere ver la aplicación.
